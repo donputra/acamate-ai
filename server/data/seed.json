@@ -1,0 +1,80 @@
+{
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Makalah Sistem Informasi",
+      "course": "Sistem Informasi",
+      "deadline": "Besok",
+      "priority": "Tinggi",
+      "completed": false,
+      "createdAt": "2026-07-07T10:00:00.000Z"
+    },
+    {
+      "id": "task-2",
+      "title": "Presentasi Basis Data",
+      "course": "Basis Data",
+      "deadline": "3 hari lagi",
+      "priority": "Sedang",
+      "completed": false,
+      "createdAt": "2026-07-07T10:05:00.000Z"
+    },
+    {
+      "id": "task-3",
+      "title": "Quiz Jaringan Komputer",
+      "course": "Jaringan Komputer",
+      "deadline": "Minggu depan",
+      "priority": "Rendah",
+      "completed": false,
+      "createdAt": "2026-07-07T10:10:00.000Z"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "schedule-1",
+      "day": "Senin",
+      "time": "19.00",
+      "title": "Belajar Basis Data",
+      "note": "Fokus konsep tabel, relasi, primary key.",
+      "createdAt": "2026-07-07T10:00:00.000Z"
+    },
+    {
+      "id": "schedule-2",
+      "day": "Selasa",
+      "time": "20.00",
+      "title": "Review Sistem Informasi",
+      "note": "Buat ringkasan dan peta konsep.",
+      "createdAt": "2026-07-07T10:05:00.000Z"
+    },
+    {
+      "id": "schedule-3",
+      "day": "Rabu",
+      "time": "19.30",
+      "title": "Latihan soal Jaringan Komputer",
+      "note": "Kerjakan 10 soal dan cek pembahasan.",
+      "createdAt": "2026-07-07T10:10:00.000Z"
+    }
+  ],
+  "history": [
+    {
+      "id": "hist-1",
+      "role": "user",
+      "content": "Tolong jelaskan konsep dasar basis data.",
+      "intent": "tanya_materi",
+      "createdAt": "2026-07-07T09:00:00.000Z"
+    },
+    {
+      "id": "hist-2",
+      "role": "assistant",
+      "content": "Basis data adalah kumpulan data yang disusun secara terstruktur agar mudah disimpan, dicari, diubah, dan dikelola. Contohnya data mahasiswa, nilai, mata kuliah, dan jadwal kuliah.",
+      "intent": "tanya_materi",
+      "createdAt": "2026-07-07T09:00:05.000Z"
+    },
+    {
+      "id": "hist-3",
+      "role": "user",
+      "content": "Buatkan latihan soal basis data.",
+      "intent": "latihan_soal",
+      "createdAt": "2026-07-07T09:10:00.000Z"
+    }
+  ]
+}

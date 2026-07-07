@@ -1,0 +1,22 @@
+{
+  "name": "acamate-ai",
+  "version": "1.0.0",
+  "description": "AcaMate AI — Chatbot Asisten Akademik Mahasiswa Berbasis AI Agent",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n CLIENT,SERVER -c blue,magenta \"npm run dev -w client\" \"npm run dev -w server\"",
+    "install:all": "npm install",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
